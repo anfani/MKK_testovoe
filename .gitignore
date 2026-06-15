@@ -1,0 +1,9 @@
+.venv/
+.idea/
+__pycache__/
+*.pyc
+.env
+.flow/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
